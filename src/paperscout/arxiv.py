@@ -31,7 +31,12 @@ def search(topic: str, max_results: int = 12) -> list[Paper]:
         "sortOrder": "descending",
         "max_results": max_results,
     }
-    resp = httpx.get(API, params=params, timeout=30, follow_redirects=True)
+    resp = None
+    for attempt in range(4):
+        resp = httpx.get(API, params=params, timeout=60, follow_redirects=True)
+        if resp.status_code != 429:
+            break
+        time.sleep(5 * (attempt + 1))  # arXiv rate limit — back off politely
     resp.raise_for_status()
     time.sleep(0.5)  # be polite to the free API
 

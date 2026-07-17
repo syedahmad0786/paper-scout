@@ -8,6 +8,9 @@
   <img src="https://img.shields.io/badge/License-MIT-green" alt="MIT"/>
 </p>
 
+> ✅ **Verified end-to-end** on Windows with local Ollama (`llama3.1`, `num_ctx=8192`) — every command below is from a real run.
+
+
 **Paper Scout** turns a research topic into a briefing you can actually use:
 it pulls the newest arXiv papers, has a local LLM write per-paper summaries
 and a cross-paper comparison table, lists open questions, and renders an
@@ -46,6 +49,8 @@ Found 12 papers (2026-05-30 → 2026-07-14)
 Digest → reports/llm_agents_for_software_engineering.md
 Topic map → reports/llm_agents_for_software_engineering_map.html
 ```
+
+Real, unedited output from a verified run: [`examples/sample_report.md`](./examples/sample_report.md)
 
 The Markdown digest contains: a 3-sentence field snapshot, contribution +
 why-it-matters bullets per paper, an approach/eval comparison table, open

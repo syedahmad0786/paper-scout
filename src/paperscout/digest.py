@@ -20,7 +20,9 @@ def get_llm(temperature: float = 0.2):
     from langchain_ollama import ChatOllama
 
     return ChatOllama(
-        model=os.getenv("OLLAMA_MODEL", "llama3.1"), temperature=temperature
+        model=os.getenv("OLLAMA_MODEL", "llama3.1"),
+        temperature=temperature,
+        num_ctx=int(os.getenv("OLLAMA_NUM_CTX", "8192")),
     )
 
 
