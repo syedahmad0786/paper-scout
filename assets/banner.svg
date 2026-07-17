@@ -1,0 +1,14 @@
+<svg width="1280" height="260" viewBox="0 0 1280 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="paper-scout">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#ffa657"/><stop offset="100%" stop-color="#d2a8ff"/>
+  </linearGradient></defs>
+  <rect width="1280" height="260" rx="16" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <text x="80" y="118" font-family="'Cascadia Code',Consolas,monospace" font-size="54" font-weight="700" fill="#e6edf3">paper<tspan fill="url(#g)">-scout</tspan></text>
+  <text x="82" y="158" font-family="'Cascadia Code',Consolas,monospace" font-size="19" fill="#8b949e">a research topic in, a cited digest + interactive topic map out</text>
+  <text x="82" y="205" font-family="'Cascadia Code',Consolas,monospace" font-size="15" fill="#79c0ff">arXiv API&#160;&#160;&#8594;&#160;&#160;<tspan fill="#ffbd2e">LLM digest + comparison table</tspan>&#160;&#160;&#8594;&#160;&#160;<tspan fill="#7ee787">report.md</tspan>&#160;&#160;+&#160;&#160;<tspan fill="#d2a8ff">topic_map.html</tspan></text>
+  <g transform="translate(1095,130)" stroke="#30363d" fill="none">
+    <circle cx="-60" cy="-40" r="7" fill="#1f6feb" stroke="none"/><circle cx="-60" cy="0" r="7" fill="#1f6feb" stroke="none"/><circle cx="-60" cy="40" r="7" fill="#1f6feb" stroke="none"/>
+    <circle cx="55" cy="-55" r="6" fill="#7ee787" stroke="none"/><circle cx="55" cy="-18" r="6" fill="#7ee787" stroke="none"/><circle cx="55" cy="18" r="6" fill="#7ee787" stroke="none"/><circle cx="55" cy="55" r="6" fill="#7ee787" stroke="none"/>
+    <path d="M-53 -40 L48 -55 M-53 -40 L48 -18 M-53 0 L48 -18 M-53 0 L48 18 M-53 40 L48 18 M-53 40 L48 55" stroke="#30363d" stroke-width="1.5"/>
+  </g>
+</svg>
